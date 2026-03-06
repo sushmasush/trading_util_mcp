@@ -60,7 +60,7 @@ The agent uses a text-based ReAct loop (Thought → Action → Observation) that
 ### Step 1 — Clone or navigate to the project
 
 ```bash
-cd C:\Personal\trading\aggregators
+cd C:\trading\aggregators
 ```
 
 ### Step 2 — Create a virtual environment (recommended)
