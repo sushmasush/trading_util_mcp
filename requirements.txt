@@ -1,0 +1,24 @@
+# MCP server
+mcp[cli]
+
+# HTTP client
+httpx
+
+# Environment variables
+python-dotenv
+
+# Data
+yfinance
+pandas
+
+# LangGraph agent
+langgraph
+langchain-core
+langchain-ollama
+langchain-groq
+langchain-mcp-adapters
+langchain-community
+
+# Utilities (stdlib in 3.11+ but pinned for safety)
+aiohttp
+anyio

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "trading-aggregator": {
+      "command": "python",
+      "args": ["C:/aggregators/mcp_server.py"],
+      "env": {
+        "BLS_API_KEY": "your_bls_key_here",
+        "FRED_API_KEY": "your_fred_key_here",
+        "ALPHA_VANTAGE_API_KEY": "your_alpha_vantage_key_here",
+        "DATA_DIR": "/data"
+      }
+    }
+  }
+}
